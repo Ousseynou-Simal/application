@@ -2,7 +2,7 @@
 Predict the price per m² of homes sold in Paris and its inner suburbs
 from DVF transactions enriched with Filosofi socio-economic data
 """
-
+import s3fs # Pour la lecture des données depuis le cloud Onyxia
 import argparse
 import logging
 import os
@@ -224,3 +224,6 @@ logger.debug(f"\n{80 * '-'}\nÉvaluation du modèle avec skore\n{80 * '-'}")
 evaluate_with_skore(pipe, X_train, y_train, X_test, y_test)
 
 logger.debug(f"\n{80 * '-'}\nFIN DU SCRIPT !\n{80 * '-'}")
+
+# BUCKET_PERSONNEL = "osimal"
+# CHEMIN_FICHIER = "ensae-reproductibilite/data/raw/dvf.parquet"

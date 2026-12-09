@@ -10,5 +10,6 @@ COPY pyproject.toml .
 RUN uv sync
 
 COPY train.py .
+COPY app ./app
 COPY src ./src
-CMD ["uv", "run", "train.py"]
+CMD ["./app/run.sh"]

@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dvf-service
+spec:
+  selector:
+    app: dvf
+  ports:
+    - protocol: TCP
+      port: 80 # Port du service qu'on lit au port du conteneur
+      targetPort: 8000 # Le port du conteneur

@@ -24,4 +24,4 @@ spec:
           valueFrom:
             secretKeyRef:
               name: api-jeton
-              key: JETON_API
+              key: JETON_API # nom u secret qu'on a créé

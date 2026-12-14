@@ -47,6 +47,25 @@ curl -G "http://127.0.0.1:8000/predict" \
   -d surface=65 -d nombre_pieces=3
 ```
 
+### Avec Docker
+
+L'API peut aussi être lancée dans un conteneur Docker :
+
+```bash
+docker build -t application .
+docker run -p 8000:8000 application
+```
+
+Au démarrage, le conteneur entraîne d'abord le modèle (`train.py`), puis lance
+l'API sur le port 8000 (écoute sur l'adresse `0.0.0.0`).
+
+### Déploiement
+
+L'API est déployée sur Kubernetes avec ArgoCD. Les manifestes de déploiement
+ne sont pas dans ce dépôt mais dans le dépôt GitOps `application-deployment`,
+que ArgoCD surveille. L'API est disponible à l'adresse
+https://app-mlops.lab.sspcloud.fr.
+
 ## Contribuer
 
 Avant chaque _commit_, un _hook_ `pre-commit` vérifie le code avec `ruff`

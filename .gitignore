@@ -5,3 +5,9 @@ __pycache__/
 *.parquet
 .venv/
 model.skops
+/.quarto/
+*.html
+*_files
+_site/
+
+**/*.quarto_ipynb

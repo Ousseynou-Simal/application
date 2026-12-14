@@ -1,0 +1,18 @@
+  project:
+    type: website
+    render:
+      - index.qmd
+
+  website:
+    title: "Prix de l'immobilier en petite couronne"
+    navbar:
+      left:
+        - text: "Accueil"
+          href: index.qmd
+
+  format:
+    html:
+      lang: fr
+      theme: cosmo
+      css: styles.css
+      toc: true
